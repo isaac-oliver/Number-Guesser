@@ -12,3 +12,4 @@ while guess != numb:
     guess = int(input("Guess a number between 1 and 100: "))
 
 print("Congratulations! You guessed the number!")
+print("The number was: " + str(numb))
